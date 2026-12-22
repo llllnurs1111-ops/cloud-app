@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Проверка надёжности пароля</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Проверка надёжности пароля</h1>
+    <p class="note">Используйте только тестовые пароли. Не вводите свои настоящие пароли.</p>
+
+    <label for="password">Тестовый пароль</label>
+    <input type="password" id="password" placeholder="Введите тестовый пароль"
+           autocomplete="off">
+    <label class="show-row">
+      <input type="checkbox" id="showPassword">
+      Показать пароль
+    </label>
+
+    <button id="check" type="button">Проверить</button>
+    <p id="result" aria-live="polite"></p>
+    <p id="length" class="length"></p>
+    <ul id="tips"></ul>
+    <footer>Учебное веб-приложение</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
